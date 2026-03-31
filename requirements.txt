@@ -1,2 +1,4 @@
 # Python dependencies
-requests
+groq
+python-dotenv
+streamlit
